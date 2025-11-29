@@ -1,0 +1,13 @@
+name: lung-cancer-classifier
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - statsmodels
+  - jupyter
+  - pip
+  - pip:
+      - xgboost
+      - shap
