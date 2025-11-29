@@ -35,14 +35,26 @@ Compact models using only 10–50 top-ranked biomarker genes produced comparable
 
 ## Repository Structure
 .
+.
+├── README.md
 ├── notebook.ipynb
 ├── requirements.txt
 ├── environment.yml
 ├── .gitignore
-└── README.md
-
-
----
+│
+├── results/
+│   ├── compact_model_performance.tsv
+│   ├── consensus_gene_importance.tsv
+│   ├── top_gene_stats_fdr.tsv
+│
+├── plots/
+│   ├── expression_values_plot.png
+│   ├── pca_plot.png
+│   ├── shap_summary_plot.png
+│
+└── data/  (not included in repository)
+    ├── TCGA.LUAD.sampleMap_HiSeqV2.gz   (user must download)
+    ├── TCGA.LUSC.sampleMap_HiSeqV2.gz   (user must download)
 
 ## Installation
 
